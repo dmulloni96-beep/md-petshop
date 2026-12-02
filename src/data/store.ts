@@ -1,10 +1,10 @@
 // Editá acá los datos del local y el catálogo.
-import dentalifeImage from "@/assets/products/purina-dentalife-mediano.webp.asset.json";
-import dogproSeniorImage from "@/assets/products/dogpro-senior-carne.png.asset.json";
-import dogproImage from "@/assets/products/dogpro-carne.png.asset.json";
-import dogpro90Image from "@/assets/products/dogpro-lata-90g.png.asset.json";
-import catproCarneImage from "@/assets/products/catpro-carne.png.asset.json";
-import catproPescadoImage from "@/assets/products/catpro-pescado.png.asset.json";
+import dentalifeImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import dogproSeniorImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import dogproImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import dogpro90Image from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import catproCarneImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import catproPescadoImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
 
 export const STORE = {
   name: "MD Petshop",
