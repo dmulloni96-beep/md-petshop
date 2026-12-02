@@ -18,7 +18,7 @@ export const STORE = {
     { d: "Lunes a viernes", h: "8:30 a 12:30 y 16:30 a 20:00" },
     { d: "Sábados", h: "9:00 a 13:00" },
   ],
-  deliveryMinimum: 30000,
+  deliveryMinimum: 15000,
   deliveryAreas: [
     "Granadero Baigorria", "Capitán Bermúdez", "Fray Luis Beltrán", "San Lorenzo", "Ricardone",
     "Puerto General San Martín", "Timbúes", "Aldao", "Andino", "Luis Palacios", "Ibarlucea",
@@ -155,10 +155,10 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "piedras-mi-gato", name: "Piedras Sanitarias Mi Gato", pet: "Gatos", category: "Higiene", size: "A consultar",
-    format: "2 kg o 4 kg", variant: "Piedras sanitarias", price: 3900, stock: "ok", options: ["2 kg", "4 kg"],
+    format: "4 kg", variant: "Piedras sanitarias", price: 3900, stock: "ok", options: ["4 kg"],
     image: "https://d22fxaf9t8d39k.cloudfront.net/4c7abf88f64a3942cbce852438c595ced00c20de6e2cbe916f1cbe341eac7241487685.png",
     spec: "Bolsa de piedras sanitarias para gatos",
-    description: "Bolsa de piedras sanitarias para gatos. Presentaciones de 2 kg y 4 kg.",
+    description: "Bolsa de piedras sanitarias para gatos. Presentación de 4 kg.",
     keywords: "piedras sanitarias mi gato arena higiene", sourceUrl: "https://mdpetshop.empretienda.com.ar/varios/higiene/arena-aglutinante/piedras-sanitarias-mi-gato",
   },
   {
@@ -355,7 +355,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "purina-dentalife-perro-mediano", name: "Purina Dentalife Perro Mediano", pet: "Perros", category: "Golosinas", size: "Único",
     format: "Snack dental 119 g", variant: "Perros medianos", price: 4200, stock: "ok",
-    image: dentalifeImage.url,
+    image: "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\purina-dentalife-perro-mediano.png.webp",
     spec: "Cuidado oral diario para perros medianos",
     description: "Snack dental de uso diario con una textura porosa que estimula la masticación, incluso con los dientes en áreas difíciles de alcanzar.",
     keywords: "purina dentalife dental snack golosina perro mediano cuidado oral", sourceUrl: "https://mdpetshop.empretienda.com.ar/perros/golosinas/purina-dentalife-perro-mediano",
@@ -363,7 +363,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "lata-dogpro-senior-sabor-carne", name: "Lata DogPro Senior Sabor Carne", pet: "Perros", category: "Alimento húmedo", size: "Único",
     format: "Lata 340 g", variant: "Carne", price: 5200, stock: "ok",
-    image: dogproSeniorImage.url,
+    image: "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\155676-1200-auto-removebg-preview.png",
     spec: "Para perros mayores de 7 años",
     description: "Alimento húmedo completo Premium para perros mayores de 7 años, con vitaminas, minerales y proteínas de alto valor biológico. Contiene glucosamina que contribuye a la salud articular y aceite de coco para la flora intestinal.",
     keywords: "dogpro senior carne perro mayor lata humedo", sourceUrl: "https://mdpetshop.empretienda.com.ar/perros/alimento-humedo/lata-dogpro-senior-sabor-carne",
@@ -371,9 +371,9 @@ export const PRODUCTS: Product[] = [
   {
     id: "lata-dogpro-sabor-carne", name: "Lata DogPro Sabor Carne", pet: "Perros", category: "Alimento húmedo", size: "Único",
     format: "Lata 90 g o 340 g", variant: "Carne", price: 5200, stock: "ok", options: ["90 g", "340 g"],
-    image: dogproImage.url,
+    image: "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\155673-1200-auto-removebg-preview.png",
     presentations: [
-      { label: "Lata 90 g", price: 1900, image: dogpro90Image.url },
+      { label: "Lata 90 g", price: 2000, image: dogpro90Image.url },
       { label: "Lata 340 g", price: 5200, image: dogproImage.url },
     ],
     spec: "Alimento húmedo para perros adultos",
@@ -383,7 +383,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "lata-catpro-sabor-carne", name: "Lata CatPro Sabor Carne", pet: "Gatos", category: "Alimento húmedo", size: "Único",
     format: "Lata 340 g", variant: "Carne", price: 5200, stock: "ok",
-    image: catproCarneImage.url,
+    image: "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\catpro_carne-removebg-preview.png",
     spec: "Para gatos adultos desde los 12 meses",
     description: "Alimento húmedo completo Premium, cocido al vapor, con una mezcla equilibrada de macronutrientes, micronutrientes y aditivos de alta calidad para gatos adultos desde los 12 meses.",
     keywords: "catpro adulto carne gato lata humedo", sourceUrl: "https://mdpetshop.empretienda.com.ar/gatos/alimento-humedo/lata-catpro-sabor-carne",
@@ -391,7 +391,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "lata-catpro-sabor-pescado", name: "Lata CatPro Sabor Pescado", pet: "Gatos", category: "Alimento húmedo", size: "Único",
     format: "Lata 340 g", variant: "Pescado", price: 5200, stock: "ok",
-    image: catproPescadoImage.url,
+    image: "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\cat_pro_pes-removebg-preview.png",
     spec: "Para gatos adultos desde los 12 meses",
     description: "Alimento húmedo completo Premium sabor pescado, cocido al vapor, con una mezcla equilibrada de nutrientes de alta calidad para gatos adultos desde los 12 meses.",
     keywords: "catpro adulto pescado gato lata humedo", sourceUrl: "https://mdpetshop.empretienda.com.ar/gatos/alimento-humedo/lata-catpro-sabor-pescado",
