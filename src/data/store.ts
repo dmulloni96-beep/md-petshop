@@ -3,7 +3,7 @@ import dentalifeImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petsh
 import dogproSeniorImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
 import dogproImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
 import dogpro90Image from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
-import catproCarneImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import catproCarneImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\cat_pro_pes-removebg-preview.png";
 import catproPescadoImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
 
 export const STORE = {
