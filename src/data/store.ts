@@ -1,10 +1,10 @@
 // Editá acá los datos del local y el catálogo.
-import dentalifeImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
-import dogproSeniorImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
-import dogproImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
-import dogpro90Image from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
-import catproCarneImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\cat_pro_pes-removebg-preview.png";
-import catproPescadoImage from "@/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos.png.asset.json";
+import dentalifeImage from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\purina-dentalife-perro-mediano.png.webp";
+import dogproSeniorImage from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\155676-1200-auto-removebg-preview.png";
+import dogproImage from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\155673-1200-auto-removebg-preview.png";
+import dogpro90Image from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\155679-1200-auto-removebg-preview.png";
+import catproCarneImage from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\catpro_carne-removebg-preview.png";
+import catproPescadoImage from "/C:\Users\valmi\OneDrive\Documentos\GitHub\md-petshop\public\productos\cat_pro_pes-removebg-preview.png";
 
 export const STORE = {
   name: "MD Petshop",
